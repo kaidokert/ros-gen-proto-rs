@@ -1,0 +1,10 @@
+[package]
+name = "ros_test_gen"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+roslibrust_codegen = "0.16.0"
+
+[build-dependencies]
+roslibrust_codegen = "0.16.0"
